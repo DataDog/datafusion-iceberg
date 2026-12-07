@@ -47,7 +47,7 @@ impl IcebergMetadataDataSource {
     /// Creates a source with the requested output columns.
     pub fn try_new(
         provider: IcebergMetadataTableProvider,
-        projection: Option<&[usize]>,
+        projection: Option<&Vec<usize>>,
     ) -> Result<Self> {
         let schema = match projection {
             Some(indices) => Arc::new(provider.schema().project(indices)?),
@@ -56,7 +56,7 @@ impl IcebergMetadataDataSource {
         Ok(Self {
             provider,
             schema,
-            projection: projection.map(<[usize]>::to_vec),
+            projection: projection.cloned(),
         })
     }
 
