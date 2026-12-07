@@ -3305,7 +3305,7 @@ dependencies = [
 [[package]]
 name = "iceberg"
 version = "0.10.1"
-source = "git+https://github.com/DataDog/iceberg-rust?rev=6fc3e3ebb28f2533e2d8de88e25525eb627c165e#6fc3e3ebb28f2533e2d8de88e25525eb627c165e"
+source = "git+https://github.com/DataDog/iceberg-rust?rev=000c7c3e852aecefecd1be6d42625e22b8336086#000c7c3e852aecefecd1be6d42625e22b8336086"
 dependencies = [
  "aes-gcm",
  "anyhow",
@@ -3366,7 +3366,7 @@ dependencies = [
 [[package]]
 name = "iceberg-catalog-rest"
 version = "0.10.1"
-source = "git+https://github.com/DataDog/iceberg-rust?rev=6fc3e3ebb28f2533e2d8de88e25525eb627c165e#6fc3e3ebb28f2533e2d8de88e25525eb627c165e"
+source = "git+https://github.com/DataDog/iceberg-rust?rev=000c7c3e852aecefecd1be6d42625e22b8336086#000c7c3e852aecefecd1be6d42625e22b8336086"
 dependencies = [
  "async-trait",
  "chrono",
@@ -3447,7 +3447,7 @@ dependencies = [
 [[package]]
 name = "iceberg-property-macro"
 version = "0.10.1"
-source = "git+https://github.com/DataDog/iceberg-rust?rev=6fc3e3ebb28f2533e2d8de88e25525eb627c165e#6fc3e3ebb28f2533e2d8de88e25525eb627c165e"
+source = "git+https://github.com/DataDog/iceberg-rust?rev=000c7c3e852aecefecd1be6d42625e22b8336086#000c7c3e852aecefecd1be6d42625e22b8336086"
 dependencies = [
  "proc-macro2",
  "quote",
