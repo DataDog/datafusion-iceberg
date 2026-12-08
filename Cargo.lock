@@ -3305,7 +3305,7 @@ dependencies = [
 [[package]]
 name = "iceberg"
 version = "0.10.1"
-source = "git+https://github.com/DataDog/iceberg-rust?rev=e93fadaf96e54d84e83cb91d91a250a442926bdb#e93fadaf96e54d84e83cb91d91a250a442926bdb"
+source = "git+https://github.com/DataDog/iceberg-rust?rev=305bb9d829ee9080e8b7f83f66dcbc08aac120f4#305bb9d829ee9080e8b7f83f66dcbc08aac120f4"
 dependencies = [
  "aes-gcm",
  "anyhow",
@@ -3345,7 +3345,7 @@ dependencies = [
  "parquet-geospatial",
  "parquet-variant-compute",
  "rand 0.9.5",
- "reqwest 0.13.5",
+ "reqwest",
  "roaring",
  "serde",
  "serde_bytes",
@@ -3367,7 +3367,7 @@ dependencies = [
 [[package]]
 name = "iceberg-catalog-rest"
 version = "0.10.1"
-source = "git+https://github.com/DataDog/iceberg-rust?rev=e93fadaf96e54d84e83cb91d91a250a442926bdb#e93fadaf96e54d84e83cb91d91a250a442926bdb"
+source = "git+https://github.com/DataDog/iceberg-rust?rev=305bb9d829ee9080e8b7f83f66dcbc08aac120f4#305bb9d829ee9080e8b7f83f66dcbc08aac120f4"
 dependencies = [
  "async-trait",
  "chrono",
@@ -3376,7 +3376,7 @@ dependencies = [
  "iceberg-property-macro",
  "itertools 0.13.0",
  "moka",
- "reqwest 0.13.5",
+ "reqwest",
  "serde",
  "serde_derive",
  "serde_json",
@@ -3448,7 +3448,7 @@ dependencies = [
 [[package]]
 name = "iceberg-property-macro"
 version = "0.10.1"
-source = "git+https://github.com/DataDog/iceberg-rust?rev=e93fadaf96e54d84e83cb91d91a250a442926bdb#e93fadaf96e54d84e83cb91d91a250a442926bdb"
+source = "git+https://github.com/DataDog/iceberg-rust?rev=305bb9d829ee9080e8b7f83f66dcbc08aac120f4#305bb9d829ee9080e8b7f83f66dcbc08aac120f4"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -4211,7 +4211,7 @@ dependencies = [
  "percent-encoding",
  "quick-xml",
  "rand 0.10.4",
- "reqwest 0.12.28",
+ "reqwest",
  "ring",
  "rustls-pki-types",
  "serde",
@@ -4981,38 +4981,6 @@ dependencies = [
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "wasm-streams",
- "web-sys",
-]
-
-[[package]]
-name = "reqwest"
-version = "0.13.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "16a1cfa75cc186dd73d5818e510e042e40927bccc9c236b061cea97e1eb08029"
-dependencies = [
- "base64 0.23.1",
- "bytes",
- "futures-core",
- "http 1.5.0",
- "http-body 1.1.0",
- "http-body-util",
- "hyper",
- "hyper-util",
- "js-sys",
- "log",
- "percent-encoding",
- "pin-project-lite",
- "serde",
- "serde_json",
- "serde_urlencoded",
- "sync_wrapper",
- "tokio",
- "tower",
- "tower-http",
- "tower-service",
- "url",
- "wasm-bindgen",
- "wasm-bindgen-futures",
  "web-sys",
 ]
 
